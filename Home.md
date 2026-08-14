@@ -20,6 +20,16 @@ Welcome to the official documentation and wiki for **ETDClip** — the modern, h
 
 ---
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/emirtugra-dag/ETDClip/main/Assets/screenshots/main_dark.png" alt="Dark Mode" width="31%" />
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/emirtugra-dag/ETDClip/main/Assets/screenshots/main_light.png" alt="Light Mode" width="31%" />
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/emirtugra-dag/ETDClip/main/Assets/screenshots/settings.png" alt="Settings" width="31%" />
+</p>
+
+---
+
 ## 🇹🇷 Türkçe Özet
 
 **ETDClip**, Windows için geliştirilmiş şeffaf ve modern arayüze, her zaman en üstte (Topmost) konumlandırmaya, akıllı mükerrer kopyalama korumasına, silinmeye karşı gelişmiş dosya önbellekleme sistemine ve aşırı düşük bellek kullanımına (**~15 MB RAM, %0 CPU**) sahip bağımsız bir pano yöneticisidir.
