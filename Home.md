@@ -2,8 +2,8 @@
 
 Welcome to the official documentation and wiki for **ETDClip** — the modern, high-performance, transparent Clipboard Manager for Windows 10 & Windows 11.
 
-> **Son Güncelleme / Last Updated:** `12.08.2026`  
-> **Mevcut Sürüm / Current Version:** `v1.0.1 (Kararlı Sürüm / Stable)`  
+> **Son Güncelleme / Last Updated:** `14.08.2026`  
+> **Mevcut Sürüm / Current Version:** `v1.0.2 (Kararlı Sürüm / Stable)`  
 > **Geliştirici / Author:** Emir Tuğra Dağ  
 
 ---
@@ -22,9 +22,10 @@ Welcome to the official documentation and wiki for **ETDClip** — the modern, h
 
 ## 🇹🇷 Türkçe Özet
 
-**ETDClip**, Windows için geliştirilmiş şeffaf ve modern arayüze, akıllı mükerrer kopyalama korumasına, silinmeye karşı gelişmiş dosya önbellekleme sistemine ve aşırı düşük bellek kullanımına (**~15 MB RAM, %0 CPU**) sahip bağımsız bir pano yöneticisidir.
+**ETDClip**, Windows için geliştirilmiş şeffaf ve modern arayüze, her zaman en üstte (Topmost) konumlandırmaya, akıllı mükerrer kopyalama korumasına, silinmeye karşı gelişmiş dosya önbellekleme sistemine ve aşırı düşük bellek kullanımına (**~15 MB RAM, %0 CPU**) sahip bağımsız bir pano yöneticisidir.
 
 ### Temel Öne Çıkanlar
+- **Her Zaman En Üstte (Topmost)**: Diğer tüm pencerelerin üzerinde konumlanır, Alt+V ile anında açılır ve kapanır.
 - **Şeffaf ve Modern Arayüz**: Yarı şeffaf paneller ve `Segoe MDL2 Assets` vektör ikonları.
 - **Akıllı Hash Mükerrer Önleme**: SHA-256 algoritmasıyla birebir aynı metin, görsel veya dosya gruplarını mükerrer olarak geçmişe eklemez.
 - **Gelişmiş Görsel Yakalama (5 Aşamalı Çözücü)**: Windows ekran alıntısı araçlarının (Lightshot, Snipping Tool, ShareX vb.) ham Win32 `CF_BITMAP` ve `CF_DIB` formatlarını %100 doğrulukla yakalar.
@@ -38,6 +39,7 @@ Welcome to the official documentation and wiki for **ETDClip** — the modern, h
 **ETDClip** is a high-performance, transparent and modern Clipboard Manager for Windows designed for simplicity, smart deduplication, offline privacy, and ultra-low background memory footprint (**~15 MB RAM, 0% CPU**).
 
 ### Core Features
+- **Always on Top (Topmost)**: Stays reliably on top of all windows and seamlessly toggles with Alt+V.
 - **Transparent & Modern UI**: Translucent slate panels with `Segoe MDL2 Assets` vector icons.
 - **SHA-256 Hash Deduplication**: Ignores identical text, image, or file entries to prevent clutter.
 - **5-Stage Master Image Decoder**: Captures raw Win32 `CF_BITMAP` and `CF_DIB` screenshots from external capture tools (Lightshot, Snipping Tool, ShareX, etc.).
@@ -46,4 +48,4 @@ Welcome to the official documentation and wiki for **ETDClip** — the modern, h
 
 ---
 
-📥 **[ETDClipSetup.exe İndir (v1.0.1)](https://github.com/emirtugra-dag/ETDClip/releases/download/v1.0.1/ETDClipSetup.exe)**
+📥 **[ETDClipSetup.exe İndir (v1.0.2)](https://github.com/emirtugra-dag/ETDClip/releases/download/v1.0.2/ETDClipSetup.exe)**

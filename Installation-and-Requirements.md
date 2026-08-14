@@ -1,7 +1,7 @@
 # 💻 Kurulum ve Sistem Gereksinimleri / Installation & Requirements
 
-> **Son Güncelleme / Last Updated:** `12.08.2026`  
-> **İlgili Sürüm / Target Version:** `v1.0.1 (Kararlı Sürüm / Stable)`  
+> **Son Güncelleme / Last Updated:** `14.08.2026`  
+> **İlgili Sürüm / Target Version:** `v1.0.2 (Kararlı Sürüm / Stable)`  
 
 ---
 
@@ -11,12 +11,12 @@
 ETDClip iki farklı kullanım yöntemi sunar:
 
 #### A. Kurulum Sihirbazı (Önerilen)
-1. GitHub Releases alanından **[ETDClipSetup.exe](https://github.com/emirtugra-dag/ETDClip/releases/download/v1.0.1/ETDClipSetup.exe)** dosyasını indirin.
+1. GitHub Releases alanından **[ETDClipSetup.exe](https://github.com/emirtugra-dag/ETDClip/releases/download/v1.0.2/ETDClipSetup.exe)** dosyasını indirin.
 2. İndirilen sihirbazı çalıştırın ve tercih ettiğiniz dili (Türkçe / İngilizce) seçin.
 3. Kurulum saniyeler içinde tamamlanır ve uygulama otomatik olarak başlatılır.
 
 #### B. Taşınabilir (Portable) Sürüm
-1. **[ETDClip.exe](https://github.com/emirtugra-dag/ETDClip/releases/download/v1.0.1/ETDClip.exe)** dosyasını indirin.
+1. **[ETDClip.exe](https://github.com/emirtugra-dag/ETDClip/releases/download/v1.0.2/ETDClip.exe)** dosyasını indirin.
 2. Herhangi bir kurulum gerektirmeden istediğiniz klasörden veya USB bellekten doğrudan çalıştırın.
 
 ---
@@ -45,12 +45,12 @@ ETDClip executable dosyaları (`.exe`), Windows işletim sisteminde güvenle ça
 ### 1. Installation Options
 
 #### A. Setup Installer (Recommended)
-1. Download **[ETDClipSetup.exe](https://github.com/emirtugra-dag/ETDClip/releases/download/v1.0.1/ETDClipSetup.exe)** from GitHub Releases.
+1. Download **[ETDClipSetup.exe](https://github.com/emirtugra-dag/ETDClip/releases/download/v1.0.2/ETDClipSetup.exe)** from GitHub Releases.
 2. Launch the installer, select your preferred language (English / Turkish).
 3. Installation completes in seconds and launches ETDClip automatically.
 
 #### B. Portable Version
-1. Download **[ETDClip.exe](https://github.com/emirtugra-dag/ETDClip/releases/download/v1.0.1/ETDClip.exe)**.
+1. Download **[ETDClip.exe](https://github.com/emirtugra-dag/ETDClip/releases/download/v1.0.2/ETDClip.exe)**.
 2. Run directly from any folder or USB drive with zero installation required.
 
 ---
