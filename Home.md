@@ -2,8 +2,8 @@
 
 Welcome to the official documentation and wiki for **ETDClip** — the modern, high-performance, transparent Clipboard Manager for Windows 10 & Windows 11.
 
-> **Son Güncelleme / Last Updated:** `14.08.2026`  
-> **Mevcut Sürüm / Current Version:** `v1.0.2 (Kararlı Sürüm / Stable)`  
+> **Son Güncelleme / Last Updated:** `18.08.2026`  
+> **Mevcut Sürüm / Current Version:** `v1.0.3 (Kararlı Sürüm / Stable)`  
 > **Geliştirici / Author:** Emir Tuğra Dağ  
 
 ---
@@ -58,4 +58,4 @@ Welcome to the official documentation and wiki for **ETDClip** — the modern, h
 
 ---
 
-📥 **[ETDClipSetup.exe İndir (v1.0.2)](https://github.com/emirtugra-dag/ETDClip/releases/download/v1.0.2/ETDClipSetup.exe)**
+📥 **[ETDClipSetup.exe İndir (v1.0.3)](https://github.com/emirtugra-dag/ETDClip/releases/download/v1.0.3/ETDClipSetup.exe)**
